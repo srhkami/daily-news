@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 敏感設定
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# 輸出與快取（本地執行產物）
+output/
+logs/
+cache/
+
+# Claude Code 個人設定
+.claude/

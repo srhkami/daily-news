@@ -1,0 +1,102 @@
+schedule:
+  timezone: "Asia/Taipei"
+  hour: 8
+  minute: 0
+
+gemini:
+  model: "gemini-2.0-flash"
+  temperature: 0.3
+  batch_size: 5
+  rate_limit_delay: 1.0  # 批次間隔（秒）
+
+arxiv:
+  categories:
+    - "cs.AI"
+    - "cs.LG"
+    - "cs.CL"
+    - "cs.CV"
+    - "stat.ML"
+  max_results_per_query: 100
+  max_papers_final: 8
+  lookback_hours: 36  # 多抓一些避免時區邊界遺漏
+  whitelist_keywords:
+    - "llm"
+    - "large language model"
+    - "agent"
+    - "rag"
+    - "retrieval"
+    - "reasoning"
+    - "alignment"
+    - "fine-tuning"
+    - "fine-tune"
+    - "rlhf"
+    - "multimodal"
+    - "benchmark"
+    - "efficient"
+    - "diffusion"
+    - "vision-language"
+    - "code generation"
+    - "chain-of-thought"
+    - "in-context learning"
+    - "transformer"
+    - "attention"
+  top_institutions:
+    - "google"
+    - "deepmind"
+    - "openai"
+    - "anthropic"
+    - "meta"
+    - "microsoft"
+    - "apple"
+    - "nvidia"
+    - "mit"
+    - "stanford"
+    - "cmu"
+    - "berkeley"
+    - "oxford"
+    - "cambridge"
+    - "tsinghua"
+    - "peking university"
+    - "eth zurich"
+    - "hugging face"
+
+github:
+  max_projects: 4
+  ai_keywords:
+    - "llm"
+    - "gpt"
+    - "ai"
+    - "transformer"
+    - "diffusion"
+    - "agent"
+    - "rag"
+    - "embedding"
+    - "fine-tune"
+    - "inference"
+    - "multimodal"
+    - "language model"
+    - "neural"
+    - "machine learning"
+    - "deep learning"
+  min_stars_today: 20
+
+rss:
+  max_articles_per_source: 3
+  max_articles_total: 11
+  lookback_hours: 36
+  request_timeout: 15
+  concurrent_requests: 10
+
+output:
+  base_dir: "output"
+  keep_days: 30
+
+telegram:
+  max_message_length: 4000
+  message_delay: 1.5
+  send_document: true
+  parse_mode: "HTML"
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
